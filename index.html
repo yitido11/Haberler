@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doğrulanmış Haber · Türkiye ve dünyadan önemli haberler</title>
+<meta name="description" content="En az iki bağımsız kaynakta doğrulanmış önemli Türkiye ve dünya haberleri. 5 dakikada bir güncellenir.">
+<meta property="og:title" content="Doğrulanmış Haber">
+<meta property="og:description" content="En az iki bağımsız kaynakta doğrulanmış önemli Türkiye ve dünya haberleri.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f3d75">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header class="ust">
+  <div class="kap ust-ic">
+    <a class="logo" href="#/">
+      <span class="logo-isaret" aria-hidden="true">✓</span>
+      <span>
+        <strong>Doğrulanmış Haber</strong>
+        <small>En az 2 bağımsız kaynakta doğrulanan önemli haberler</small>
+      </span>
+    </a>
+    <a id="telegram" class="telegram" href="#" target="_blank" rel="noopener" hidden>Telegram'da takip et</a>
+  </div>
+  <nav class="sekmeler" aria-label="Kategoriler">
+    <div class="kap sekme-ic" id="sekmeler"></div>
+  </nav>
+</header>
+
+<main class="kap">
+  <div class="arac">
+    <input id="ara" type="search" placeholder="Haberlerde ara…" aria-label="Haberlerde ara" autocomplete="off">
+    <span id="durum" class="durum" aria-live="polite"></span>
+  </div>
+  <div id="aylar" class="aylar" hidden></div>
+  <div id="liste" class="liste"><p class="bos">Haberler yükleniyor…</p></div>
+</main>
+
+<div id="bildirim" class="bildirim" hidden></div>
+
+<footer class="alt kap">
+  Haberler güvenilir kaynakların RSS akışlarından otomatik derlenir ve yalnızca birbirinden bağımsız en az iki
+  kaynakta geçtiğinde yayımlanır. Kaynak bağlantıları haberin aslına gider.
+</footer>
+
+<script src="uygulama.js"></script>
+</body>
+</html>
